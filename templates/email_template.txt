@@ -1,0 +1,14 @@
+<html>
+<body>
+    <h2>Hello {{name}}</h2>
+
+    <p>Your {{reminder_type}} is scheduled for:</p>
+
+    <h3>{{reminder_date}}</h3>
+
+    <p>Please be prepared.</p>
+
+    <br>
+    <p>Regards,<br>Automation Team</p>
+</body>
+</html>
